@@ -1,0 +1,202 @@
+.certificate {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.border {
+  padding: var(--space-4);
+  background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 50%, #d97706 100%);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-lg);
+}
+
+.content {
+  background-color: #fffefb;
+  border-radius: var(--radius-lg);
+  padding: var(--space-12) var(--space-10);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  border: 2px solid #fde68a;
+  position: relative;
+  overflow: hidden;
+}
+
+.content::before,
+.content::after {
+  content: "";
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  border: 3px solid #fde68a;
+  border-radius: 50%;
+  opacity: 0.4;
+}
+
+.content::before {
+  top: -50px;
+  left: -50px;
+}
+
+.content::after {
+  bottom: -50px;
+  right: -50px;
+}
+
+.header {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.seal {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: var(--color-warning-light);
+  color: var(--color-warning);
+  margin-bottom: var(--space-2);
+}
+
+.institution {
+  font-size: var(--fs-base);
+  font-weight: var(--fw-semibold);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+  margin: 0;
+}
+
+.platform {
+  font-size: var(--fs-sm);
+  color: var(--color-text-muted);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.body {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-6) 0;
+}
+
+.kicker {
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-medium);
+  color: var(--color-text-muted);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  margin: 0 0 var(--space-4) 0;
+}
+
+.lead {
+  font-size: var(--fs-base);
+  color: var(--color-text-muted);
+  margin: 0;
+}
+
+.studentName {
+  font-size: var(--fs-4xl);
+  font-family: "Georgia", serif;
+  font-weight: var(--fw-bold);
+  color: var(--color-primary);
+  margin: var(--space-2) 0;
+  line-height: 1.1;
+}
+
+.courseName {
+  font-size: var(--fs-2xl);
+  font-family: "Georgia", serif;
+  color: var(--color-text);
+  margin: var(--space-2) 0 var(--space-4) 0;
+  line-height: 1.2;
+}
+
+.metaRow {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-12);
+  margin-top: var(--space-6);
+  flex-wrap: wrap;
+}
+
+.metaItem {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  text-align: center;
+}
+
+.metaLabel {
+  font-size: var(--fs-xs);
+  color: var(--color-text-muted);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.metaValue {
+  font-size: var(--fs-sm);
+  color: var(--color-text);
+  font-weight: var(--fw-medium);
+}
+
+.footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+  margin-top: var(--space-6);
+}
+
+.signatureLine {
+  width: 220px;
+  height: 1px;
+  background-color: var(--color-text);
+  margin-bottom: var(--space-2);
+}
+
+.signatureLabel {
+  font-size: var(--fs-xs);
+  color: var(--color-text-muted);
+  margin: 0;
+}
+
+.verified {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-top: var(--space-4);
+  padding: var(--space-2) var(--space-4);
+  background-color: var(--color-success-light);
+  color: var(--color-success);
+  border-radius: var(--radius-full);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-medium);
+}
+
+@media (max-width: 640px) {
+  .content {
+    padding: var(--space-8) var(--space-4);
+  }
+
+  .studentName {
+    font-size: var(--fs-2xl);
+  }
+
+  .courseName {
+    font-size: var(--fs-xl);
+  }
+
+  .metaRow {
+    gap: var(--space-6);
+  }
+}

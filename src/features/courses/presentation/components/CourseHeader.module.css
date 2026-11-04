@@ -1,0 +1,139 @@
+.header {
+  position: relative;
+  margin-bottom: var(--space-8);
+}
+
+.banner {
+  width: 100%;
+  height: 250px;
+  background-color: var(--color-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.bannerImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.bannerFallback {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(
+    135deg,
+    var(--color-primary-light) 0%,
+    #e0e7ff 100%
+  );
+  color: var(--color-primary);
+}
+
+.content {
+  max-width: 1000px;
+  margin: -60px auto 0;
+  background-color: var(--color-surface);
+  border-radius: var(--radius-xl);
+  padding: var(--space-8);
+  box-shadow: var(--shadow-lg);
+  display: flex;
+  gap: var(--space-8);
+  position: relative;
+  z-index: 10;
+}
+
+.leftInfo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.badges {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.customBadge {
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  font-size: 10px;
+  letter-spacing: 0.05em;
+}
+
+.title {
+  font-size: var(--fs-3xl);
+  font-family: var(--font-serif); /* Para ese toque elegante de la imagen */
+  color: var(--color-text);
+  margin: 0;
+  line-height: 1.2;
+}
+
+.description {
+  font-size: var(--fs-base);
+  color: var(--color-text-muted);
+  margin: 0;
+  line-height: 1.6;
+}
+
+.meta {
+  display: flex;
+  gap: var(--space-6);
+  margin-top: var(--space-2);
+  font-size: var(--fs-sm);
+  color: var(--color-text-muted);
+}
+
+.meta span {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.rightAction {
+  width: 280px;
+  flex-shrink: 0;
+  border-left: 1px solid var(--color-border);
+  padding-left: var(--space-8);
+}
+
+.progressCard {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.progressHeader {
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  color: var(--color-text);
+}
+
+.progressText {
+  font-size: var(--fs-xs);
+  color: var(--color-text-muted);
+  margin: 0;
+}
+
+.enrolledText {
+  font-size: var(--fs-xs);
+  color: var(--color-text-muted);
+  text-align: center;
+  margin: 0;
+}
+
+@media (max-width: 850px) {
+  .content {
+    flex-direction: column;
+    margin-top: -20px;
+  }
+  .rightAction {
+    width: 100%;
+    border-left: none;
+    border-top: 1px solid var(--color-border);
+    padding-left: 0;
+    padding-top: var(--space-4);
+  }
+}

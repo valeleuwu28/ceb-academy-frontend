@@ -1,0 +1,15 @@
+.header {
+  margin-bottom: var(--space-8);
+}
+
+.title {
+  font-size: var(--fs-3xl);
+  color: var(--color-text);
+  margin-bottom: var(--space-2);
+}
+
+.subtitle {
+  font-size: var(--fs-base);
+  color: var(--color-text-muted);
+  margin: 0;
+}

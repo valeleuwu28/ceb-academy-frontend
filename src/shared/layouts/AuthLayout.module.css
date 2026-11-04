@@ -1,0 +1,53 @@
+.layout {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f2faf6;
+  overflow: hidden;
+  padding: var(--space-4);
+}
+
+.circle {
+  position: absolute;
+  border-radius: 50%;
+  background-color: rgba(50, 166, 154, 0.12); /* Color primary con opacidad */
+  animation: scaleIn 1.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  transform-origin: center;
+  z-index: 0;
+}
+
+.circleTopRight {
+  width: 60vw;
+  height: 60vw;
+  top: -20vw;
+  right: -15vw;
+  animation-delay: 0.1s;
+}
+
+.circleBottomLeft {
+  width: 50vw;
+  height: 50vw;
+  bottom: -20vw;
+  left: -10vw;
+  animation-delay: 0.3s;
+}
+
+@keyframes scaleIn {
+  0% {
+    transform: scale(0);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 420px;
+}

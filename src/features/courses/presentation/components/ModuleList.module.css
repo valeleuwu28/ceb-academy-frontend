@@ -1,0 +1,123 @@
+.card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  margin-bottom: var(--space-3);
+  transition: all 0.2s ease;
+  overflow: hidden;
+}
+
+.cardOpen {
+  border-color: var(--color-primary);
+  box-shadow: 0 4px 12px rgba(50, 166, 154, 0.1);
+}
+
+.cardLocked {
+  background-color: #fafafa;
+  opacity: 0.8;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  padding: var(--space-4);
+  background: none;
+  border: none;
+  width: 100%;
+  cursor: pointer;
+  text-align: left;
+  gap: var(--space-4);
+}
+
+.iconBox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-md);
+  background-color: var(--color-bg);
+}
+
+.iconPrimary {
+  color: var(--color-primary);
+}
+.iconSuccess {
+  color: var(--color-success);
+}
+.iconLocked {
+  color: var(--color-text-muted);
+}
+
+.titleBox {
+  flex: 1;
+}
+
+.title {
+  font-size: var(--fs-base);
+  font-weight: var(--fw-semibold);
+  color: var(--color-text);
+  margin: 0 0 2px 0;
+}
+
+.subtitle {
+  font-size: var(--fs-xs);
+  color: var(--color-text-muted);
+  margin: 0;
+}
+
+.chevron {
+  color: var(--color-text-muted);
+}
+
+.content {
+  padding: 0 var(--space-4) var(--space-4) var(--space-4);
+}
+
+.lessonsList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  border-top: 1px dashed var(--color-border);
+  padding-top: var(--space-3);
+}
+
+.lessonItem {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.lessonItem:hover {
+  background-color: var(--color-bg);
+}
+
+.lessonIcon {
+  display: flex;
+}
+
+.iconMuted {
+  color: var(--color-text-muted);
+}
+
+.lessonInfo {
+  display: flex;
+  flex-direction: column;
+}
+
+.lessonTitle {
+  font-size: var(--fs-sm);
+  color: var(--color-text);
+}
+
+.lessonMeta {
+  font-size: var(--fs-xs);
+  color: var(--color-text-muted);
+}

@@ -1,0 +1,109 @@
+:root {
+  /* ============================================
+     PALETA INSTITUCIONAL CEB - ÁREA EVANGELIZACIÓN
+     ============================================ */
+
+  /* Color primario: verde agua */
+  --color-primary: #32a69a;
+  --color-primary-hover: #2a8d83;
+  --color-primary-light: #bae4d2;
+  --color-primary-dark: #1f6b63;
+
+  /* Color secundario: naranja */
+  --color-secondary: #f26716;
+  --color-secondary-hover: #d95711;
+  --color-secondary-light: #fde4d4;
+
+  /* Acento: mostaza */
+  --color-accent: #ffa300;
+  --color-accent-hover: #e09000;
+  --color-accent-light: #fff1cc;
+
+  /* Énfasis / errores: rojo vino */
+  --color-vino: #97162e;
+  --color-vino-hover: #7c1126;
+  --color-vino-light: #f9d9de;
+
+  /* Estados semánticos */
+  --color-success: #32a69a;
+  --color-success-light: #bae4d2;
+  --color-warning: #ffa300;
+  --color-warning-light: #fff1cc;
+  --color-danger: #97162e;
+  --color-danger-light: #f9d9de;
+  --color-info: #32a69a;
+  --color-info-light: #bae4d2;
+
+  /* Neutros */
+  --color-bg: #f7faf9;
+  --color-surface: #ffffff;
+  --color-border: #d9e8e4;
+  --color-text: #1a2e2b;
+  --color-text-muted: #5c7370;
+  --color-text-inverse: #ffffff;
+
+  /* Tipografía */
+  --font-sans:
+    "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-serif: "Cormorant Garamond", "Georgia", "Times New Roman", serif;
+  --font-heading: var(--font-serif); /* ← títulos usan serif */
+
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-lg: 1.125rem;
+  --fs-xl: 1.25rem;
+  --fs-2xl: 1.5rem;
+  --fs-3xl: 1.875rem;
+  --fs-4xl: 2.25rem;
+
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+
+  /* Pesos específicos para titulares serif */
+  --fw-heading: 500;
+  --fw-heading-strong: 600;
+
+  /* Espaciado */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+
+  /* Radios */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+
+  /* Sombras */
+  --shadow-sm: 0 1px 2px rgba(26, 46, 43, 0.06);
+  --shadow-md: 0 4px 6px rgba(26, 46, 43, 0.08);
+  --shadow-lg: 0 10px 15px rgba(26, 46, 43, 0.1);
+  --shadow-xl: 0 20px 25px rgba(26, 46, 43, 0.15);
+
+  /* Layout */
+  --navbar-height: 64px;
+  --sidebar-width: 240px;
+  --content-max-width: 1200px;
+
+  /* Transiciones */
+  --transition-fast: 150ms ease;
+  --transition-base: 250ms ease;
+  --transition-slow: 350ms ease;
+
+  /* Z-index */
+  --z-navbar: 100;
+  --z-sidebar: 90;
+  --z-modal: 1000;
+  --z-toast: 1100;
+}

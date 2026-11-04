@@ -1,0 +1,31 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.breadcrumb {
+  font-size: var(--fs-sm);
+}
+
+.breadcrumb a {
+  color: var(--color-primary);
+  font-weight: var(--fw-medium);
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.loadingWrapper {
+  display: grid;
+  place-items: center;
+  min-height: 300px;
+}

@@ -1,0 +1,9 @@
+.list {
+  display: flex;
+  flex-direction: column;
+}
+@media (max-width: 640px) {
+  .list {
+    grid-template-columns: 1fr;
+  }
+}

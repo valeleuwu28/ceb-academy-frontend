@@ -1,0 +1,128 @@
+.card {
+  display: flex;
+  width: 100%;
+  background-color: var(--color-primary-dark);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  margin-bottom: var(--space-8);
+  box-shadow: var(--shadow-md);
+  min-height: 320px;
+  max-height: 520px;
+}
+
+.content {
+  flex: 1;
+  padding: var(--space-8) var(--space-10);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: var(--space-4);
+}
+
+.kicker {
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-semibold);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.title {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 3.5vw, 2.75rem);
+  line-height: 1.1;
+  font-weight: var(--fw-medium);
+  color: var(--color-text-inverse);
+  margin: 0;
+}
+
+.description {
+  font-size: var(--fs-base);
+  color: rgba(255, 255, 255, 0.85);
+  margin: 0;
+  line-height: 1.5;
+}
+
+.progressSection {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  width: 100%;
+  margin-top: var(--space-2);
+  margin-bottom: var(--space-2);
+}
+
+.progressBarWrapper {
+  flex: 1;
+  max-width: 320px;
+  height: 6px;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.progressBarFill {
+  height: 100%;
+  background-color: var(--color-primary-light); /* Color teal claro */
+  border-radius: var(--radius-full);
+  transition: width var(--transition-base);
+}
+
+.progressText {
+  font-size: var(--fs-sm);
+  color: rgba(255, 255, 255, 0.9);
+  white-space: nowrap;
+}
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-3) var(--space-6);
+  background-color: var(--color-surface);
+  color: var(--color-primary-dark);
+  border-radius: var(--radius-md);
+  font-weight: var(--fw-semibold);
+  font-size: var(--fs-sm);
+  margin-top: var(--space-2);
+  transition: background-color var(--transition-fast);
+}
+
+.cta:hover {
+  background-color: var(--color-bg);
+}
+
+.imageWrapper {
+  flex: 0 0 35%;
+  position: relative;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Responsive: En móviles, la imagen va arriba y el texto abajo */
+@media (max-width: 768px) {
+  .card {
+    flex-direction: column-reverse;
+    min-height: auto;
+  }
+
+  .content {
+    padding: var(--space-6);
+  }
+
+  .imageWrapper {
+    flex: none;
+    height: 200px;
+    width: 100%;
+  }
+
+  .progressBarWrapper {
+    max-width: 100%;
+  }
+}

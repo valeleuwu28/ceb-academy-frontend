@@ -1,0 +1,79 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: var(--space-10) var(--space-6);
+  border-radius: var(--radius-xl);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  gap: var(--space-4);
+}
+
+.passed {
+  border-color: var(--color-success-light);
+}
+
+.failed {
+  border-color: var(--color-danger-light);
+}
+
+.iconBox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.iconSuccess {
+  color: var(--color-success);
+}
+
+.iconDanger {
+  color: var(--color-danger);
+}
+
+.title {
+  font-size: var(--fs-2xl);
+  margin: 0;
+  color: var(--color-text);
+}
+
+.scoreBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.scoreValue {
+  font-size: 4rem;
+  font-weight: var(--fw-bold);
+  color: var(--color-primary);
+  line-height: 1;
+}
+
+.scoreLabel {
+  font-size: var(--fs-sm);
+  color: var(--color-text-muted);
+}
+
+.progressWrapper {
+  width: 100%;
+  max-width: 320px;
+}
+
+.message {
+  font-size: var(--fs-sm);
+  color: var(--color-text-muted);
+  max-width: 480px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.actions {
+  display: flex;
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+  flex-wrap: wrap;
+  justify-content: center;
+}

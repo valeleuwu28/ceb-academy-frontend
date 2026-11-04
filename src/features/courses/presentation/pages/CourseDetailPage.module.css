@@ -1,0 +1,117 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.pageLayout {
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  gap: var(--space-8);
+  align-items: flex-start;
+  padding: 0 var(--space-4);
+}
+
+.mainContent {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.sectionTitle {
+  font-size: 32px;
+  font-family: var(--font-serif); /* ¡Clave para el look elegante! */
+  color: var(--color-text);
+  margin-bottom: var(--space-2);
+}
+
+.descriptionCard {
+  margin-bottom: var(--space-6);
+}
+
+.descriptionText {
+  font-size: 18px;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+}
+
+/* Columna Derecha */
+.rightColumn {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  position: sticky;
+  top: calc(var(--navbar-height) + var(--space-6));
+}
+
+/* Tarjeta verde (Para tu vida) */
+.objectivesCard {
+  background-color: #e6f4ea; /* Fondo verde suave */
+  border-radius: var(--radius-xl);
+  padding: var(--space-6);
+  color: var(--color-primary-dark);
+}
+
+.sidebarTitle {
+  font-size: 24px;
+  font-family: var(--font-serif);
+  margin: 0 0 var(--space-4) 0;
+  color: var(--color-primary-dark);
+}
+
+.objectivesList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.objectivesList li {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  font-size: 14px;
+  color: var(--color-text-muted);
+}
+
+.checkIcon {
+  color: var(--color-primary);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+/* Tarjeta naranja */
+.motivationCard {
+  background-color: #fef3c7;
+  border-radius: var(--radius-xl);
+  padding: var(--space-6);
+}
+
+.heartIconWrapper {
+  display: inline-flex;
+  background-color: white;
+  padding: var(--space-2);
+  border-radius: 50%;
+  margin-bottom: var(--space-3);
+}
+
+.heartIcon {
+  color: #f97316;
+}
+
+.motivationTitle {
+  font-size: 18px;
+  margin: 0 0 var(--space-2) 0;
+  color: #78350f;
+}
+
+.motivationText {
+  font-size: 14px;
+  color: #92400e;
+  margin: 0;
+  line-height: 1.5;
+}

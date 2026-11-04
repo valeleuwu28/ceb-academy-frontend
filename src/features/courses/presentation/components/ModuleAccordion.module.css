@@ -1,0 +1,140 @@
+.wrapper {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background-color: var(--color-surface);
+}
+
+.wrapperLocked {
+  opacity: 0.7;
+  background-color: var(--color-bg);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  width: 100%;
+  padding: var(--space-4) var(--space-5);
+  text-align: left;
+  transition: background-color var(--transition-fast);
+}
+
+.header:hover:not(:disabled) {
+  background-color: var(--color-bg);
+}
+
+.header:disabled {
+  cursor: not-allowed;
+}
+
+.chevron {
+  display: inline-flex;
+  color: var(--color-text-muted);
+}
+
+.moduleInfo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.moduleNumber {
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-medium);
+  color: var(--color-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.moduleTitle {
+  font-size: var(--fs-base);
+  font-weight: var(--fw-medium);
+  color: var(--color-text);
+}
+
+.lessons {
+  border-top: 1px solid var(--color-border);
+  padding: var(--space-2) 0;
+}
+
+.lessonItem {
+  list-style: none;
+}
+
+.lessonRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-5) var(--space-3) var(--space-10);
+  font-size: var(--fs-sm);
+  color: var(--color-text);
+  transition: background-color var(--transition-fast);
+}
+
+.lessonLink:hover {
+  background-color: var(--color-bg);
+}
+
+.lessonIcon {
+  display: inline-flex;
+  flex-shrink: 0;
+}
+
+.iconSuccess {
+  color: var(--color-success);
+}
+
+.iconCurrent {
+  color: var(--color-primary);
+  fill: var(--color-primary-light);
+}
+
+.iconLocked {
+  color: var(--color-text-muted);
+}
+
+.iconQuiz {
+  color: var(--color-warning);
+}
+
+.lessonTitle {
+  flex: 1;
+}
+
+.lessonTitleLocked {
+  color: var(--color-text-muted);
+}
+
+.lessonMinutes {
+  font-size: var(--fs-xs);
+  color: var(--color-text-muted);
+}
+
+/* Estilos específicos del quiz */
+.quizItem {
+  border-top: 1px dashed var(--color-border);
+  margin-top: var(--space-2);
+  padding-top: var(--space-2);
+}
+
+.quizRow {
+  background-color: #fffbeb;
+}
+
+.quizRow:hover {
+  background-color: #fef3c7;
+}
+
+.quizScore {
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  color: var(--color-success);
+}
+
+.quizCta {
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-medium);
+  color: var(--color-primary);
+}

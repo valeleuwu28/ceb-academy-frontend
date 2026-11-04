@@ -1,0 +1,45 @@
+.option {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.option:hover {
+  border-color: var(--color-primary);
+  background-color: var(--color-bg);
+}
+
+.optionSelected {
+  border-color: var(--color-primary);
+  background-color: var(--color-primary-light);
+}
+
+.input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.icon {
+  display: inline-flex;
+  flex-shrink: 0;
+}
+
+.iconDefault {
+  color: var(--color-text-muted);
+}
+
+.iconSelected {
+  color: var(--color-primary);
+}
+
+.text {
+  font-size: var(--fs-base);
+  color: var(--color-text);
+}
