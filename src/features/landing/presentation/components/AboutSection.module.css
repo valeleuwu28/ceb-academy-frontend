@@ -1,6 +1,10 @@
 .section {
   padding: var(--space-16) var(--space-6);
-  background-color: rgba(175, 206, 191, 0.363);
+  background-color: color-mix(
+    in srgb,
+    var(--color-accent-light) 55%,
+    var(--color-bg)
+  );
 }
 
 .container {
@@ -136,4 +140,19 @@
   margin: var(--space-2) 0 0;
   padding: 0;
   border: none;
+}
+
+@media (max-width: 560px) {
+  .section {
+    padding: var(--space-10) var(--space-4);
+  }
+
+  .infoCard {
+    padding: var(--space-3);
+  }
+
+  .thumb {
+    width: 48px;
+    height: 48px;
+  }
 }

@@ -7,8 +7,8 @@
 }
 
 .cardOpen {
-  border-color: #1a3b36;
-  box-shadow: 0 4px 20px rgba(26, 59, 54, 0.08);
+  border-color: var(--color-primary);
+  box-shadow: var(--shadow-md);
 }
 
 /* HEADER */
@@ -21,7 +21,7 @@
 }
 
 .header:hover {
-  background-color: #fafafa;
+  background-color: var(--color-bg);
 }
 
 .thumb {
@@ -74,12 +74,12 @@
 }
 
 .badgePub {
-  background-color: #e6f4ea;
-  color: #1e8e3e;
+  background-color: var(--color-success-light);
+  color: var(--color-success);
 }
 .badgeDraft {
-  background-color: #fef3c7;
-  color: #b45309;
+  background-color: var(--color-warning-light);
+  color: var(--color-warning);
 }
 
 .btnEdit {
@@ -98,8 +98,8 @@
 }
 
 .btnDeleteIcon:hover {
-  background-color: #fee2e2;
-  color: #dc2626;
+  background-color: var(--color-danger-light);
+  color: var(--color-danger);
 }
 
 .chevron {
@@ -154,22 +154,22 @@
 }
 
 .btnPrimary {
-  background-color: #1a3b36 !important;
-  color: white !important;
+  background-color: var(--color-primary) !important;
+  color: var(--color-text-inverse) !important;
 }
 
 .btnOutline {
-  background-color: white !important;
+  background-color: var(--color-surface) !important;
   border: 1px solid var(--color-border) !important;
   color: var(--color-text) !important;
 }
 
 .btnDanger {
-  color: #b91c1c !important;
+  color: var(--color-danger) !important;
   background: none !important;
 }
 .btnDanger:hover {
-  background-color: #fee2e2 !important;
+  background-color: var(--color-danger-light) !important;
 }
 
 /* Footer fechas */
@@ -177,7 +177,7 @@
   display: flex;
   gap: 24px;
   font-size: 11px;
-  color: #9ca3af;
+  color: var(--color-text-muted);
   border-top: 1px solid var(--color-border);
   padding-top: 16px;
 }

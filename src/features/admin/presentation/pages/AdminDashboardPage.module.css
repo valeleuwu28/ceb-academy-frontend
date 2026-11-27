@@ -156,8 +156,8 @@
 
 /* Tarjeta Oscura de Borrador */
 .draftCard {
-  background-color: #1a3b36; /* Verde muy oscuro de la imagen */
-  color: white;
+  background-color: var(--color-primary-dark);
+  color: var(--color-text-inverse);
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -167,12 +167,12 @@
   font-family: var(--font-serif);
   font-size: var(--fs-2xl);
   margin: 0 0 var(--space-4) 0;
-  color: white;
+  color: var(--color-text-inverse);
 }
 
 .draftPill {
-  background-color: rgba(255, 255, 255, 0.1);
-  color: #fcd34d;
+  background-color: color-mix(in srgb, var(--color-text-inverse) 10%, transparent);
+  color: var(--color-secondary);
   padding: 4px 12px;
   border-radius: var(--radius-full);
   font-size: var(--fs-xs);
@@ -181,15 +181,15 @@
 
 .draftText {
   font-size: var(--fs-sm);
-  color: rgba(255, 255, 255, 0.8);
+  color: color-mix(in srgb, var(--color-text-inverse) 80%, transparent);
   line-height: 1.6;
   margin-bottom: var(--space-6);
   flex: 1;
 }
 
 .draftBtn {
-  background-color: white;
-  color: #1a3b36;
+  background-color: var(--color-surface);
+  color: var(--color-primary-dark);
   padding: var(--space-3) var(--space-5);
   border-radius: var(--radius-md);
   font-weight: var(--fw-semibold);
@@ -198,12 +198,12 @@
   transition: background 0.2s;
 }
 .draftBtn:hover {
-  background-color: #f3f4f6;
+  background-color: var(--color-bg);
 }
 
 .draftFooter {
   font-size: var(--fs-xs);
-  color: rgba(255, 255, 255, 0.5);
+  color: color-mix(in srgb, var(--color-text-inverse) 50%, transparent);
   margin-top: var(--space-4);
   margin-bottom: 0;
 }
@@ -215,8 +215,13 @@
 
 .table {
   width: 100%;
+  min-width: 620px;
   border-collapse: collapse;
   text-align: left;
+}
+
+.tableCard {
+  overflow-x: auto;
 }
 
 .table th {
@@ -254,6 +259,16 @@
 @media (max-width: 1024px) {
   .statsGrid {
     grid-template-columns: repeat(2, 1fr);
+  }
+
+  @media (max-width: 560px) {
+    .page {
+      gap: var(--space-5);
+    }
+
+    .statsGrid {
+      grid-template-columns: 1fr;
+    }
   }
   .middleGrid {
     grid-template-columns: 1fr;

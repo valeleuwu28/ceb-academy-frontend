@@ -1,6 +1,7 @@
 .header {
   position: relative;
   margin-bottom: var(--space-8);
+  min-width: 0;
 }
 
 .banner {
@@ -26,7 +27,7 @@
   background: linear-gradient(
     135deg,
     var(--color-primary-light) 0%,
-    #e0e7ff 100%
+    var(--color-accent-light) 100%
   );
   color: var(--color-primary);
 }
@@ -42,6 +43,7 @@
   gap: var(--space-8);
   position: relative;
   z-index: 10;
+  border: 1px solid var(--color-border);
 }
 
 .leftInfo {
@@ -84,6 +86,7 @@
   margin-top: var(--space-2);
   font-size: var(--fs-sm);
   color: var(--color-text-muted);
+  flex-wrap: wrap;
 }
 
 .meta span {
@@ -128,6 +131,7 @@
   .content {
     flex-direction: column;
     margin-top: -20px;
+    padding: var(--space-6);
   }
   .rightAction {
     width: 100%;
@@ -135,5 +139,20 @@
     border-top: 1px solid var(--color-border);
     padding-left: 0;
     padding-top: var(--space-4);
+  }
+}
+
+@media (max-width: 560px) {
+  .banner {
+    height: 200px;
+  }
+
+  .content {
+    margin-inline: var(--space-2);
+    padding: var(--space-5);
+  }
+
+  .meta {
+    gap: var(--space-3);
   }
 }

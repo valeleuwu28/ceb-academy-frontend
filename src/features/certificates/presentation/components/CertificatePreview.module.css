@@ -6,19 +6,24 @@
 
 .border {
   padding: var(--space-4);
-  background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 50%, #d97706 100%);
+  background: linear-gradient(
+    135deg,
+    var(--color-secondary) 0%,
+    var(--color-secondary-hover) 50%,
+    var(--color-warning) 100%
+  );
   border-radius: var(--radius-xl);
   box-shadow: var(--shadow-lg);
 }
 
 .content {
-  background-color: #fffefb;
+  background-color: var(--color-surface);
   border-radius: var(--radius-lg);
   padding: var(--space-12) var(--space-10);
   display: flex;
   flex-direction: column;
   gap: var(--space-8);
-  border: 2px solid #fde68a;
+  border: 2px solid var(--color-secondary);
   position: relative;
   overflow: hidden;
 }
@@ -29,7 +34,7 @@
   position: absolute;
   width: 100px;
   height: 100px;
-  border: 3px solid #fde68a;
+  border: 3px solid var(--color-secondary);
   border-radius: 50%;
   opacity: 0.4;
 }

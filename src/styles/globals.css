@@ -1,6 +1,55 @@
 body {
+  min-width: 320px;
   min-height: 100vh;
   background-color: var(--color-bg);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+#root {
+  min-height: 100%;
+  isolation: isolate;
+}
+
+a,
+button,
+input,
+select,
+textarea {
+  -webkit-tap-highlight-color: transparent;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 3px;
+}
+
+main > * {
+  animation: page-enter var(--transition-base) both;
+}
+
+@keyframes page-enter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
 
 /* Utilidades mínimas */

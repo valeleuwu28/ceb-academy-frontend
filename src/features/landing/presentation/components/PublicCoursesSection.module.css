@@ -73,6 +73,7 @@
   perspective: 1400px;
   cursor: pointer;
   outline: none;
+  border-radius: var(--radius-lg);
 }
 
 .card:focus-visible {
@@ -195,7 +196,7 @@
   background: linear-gradient(
     135deg,
     var(--color-primary-light) 0%,
-    #e0e7ff 100%
+    var(--color-accent-light) 100%
   );
   color: var(--color-primary);
   overflow: hidden;
@@ -228,6 +229,10 @@
 
   .card {
     height: 340px;
+  }
+
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 

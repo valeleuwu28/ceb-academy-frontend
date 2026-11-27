@@ -2,22 +2,25 @@
   display: flex;
   flex-direction: column;
   gap: var(--space-6);
+  width: 100%;
   max-width: 1300px;
   margin: 0 auto;
 }
 
 .pageLayout {
   display: grid;
-  grid-template-columns: 1fr 380px;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 360px);
   gap: var(--space-8);
   align-items: flex-start;
   padding: 0 var(--space-4);
+  min-width: 0;
 }
 
 .mainContent {
   display: flex;
   flex-direction: column;
   gap: var(--space-4);
+  min-width: 0;
 }
 
 .sectionTitle {
@@ -48,7 +51,7 @@
 
 /* Tarjeta verde (Para tu vida) */
 .objectivesCard {
-  background-color: #e6f4ea; /* Fondo verde suave */
+  background-color: var(--color-success-light);
   border-radius: var(--radius-xl);
   padding: var(--space-6);
   color: var(--color-primary-dark);
@@ -86,32 +89,59 @@
 
 /* Tarjeta naranja */
 .motivationCard {
-  background-color: #fef3c7;
+  background-color: var(--color-warning-light);
   border-radius: var(--radius-xl);
   padding: var(--space-6);
 }
 
 .heartIconWrapper {
   display: inline-flex;
-  background-color: white;
+  background-color: var(--color-surface);
   padding: var(--space-2);
   border-radius: 50%;
   margin-bottom: var(--space-3);
 }
 
 .heartIcon {
-  color: #f97316;
+  color: var(--color-danger);
 }
 
 .motivationTitle {
   font-size: 18px;
   margin: 0 0 var(--space-2) 0;
-  color: #78350f;
+  color: var(--color-primary-dark);
 }
 
 .motivationText {
   font-size: 14px;
-  color: #92400e;
+  color: var(--color-warning);
   margin: 0;
   line-height: 1.5;
+}
+
+@media (max-width: 960px) {
+  .pageLayout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-5);
+  }
+
+  .rightColumn {
+    position: static;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .pageLayout {
+    padding: 0;
+  }
+
+  .rightColumn {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .sectionTitle {
+    font-size: var(--fs-2xl);
+  }
 }

@@ -52,7 +52,7 @@
 .iframeWrapper {
   width: 100%;
   height: 600px; /* Altura fija para el visor */
-  background-color: #f1f5f9;
+  background-color: var(--color-accent-light);
 }
 
 .iframe {

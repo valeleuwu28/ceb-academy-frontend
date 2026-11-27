@@ -142,7 +142,10 @@ export function RegisterForm({ onSubmit }: RegisterFormProps) {
         fullWidth
         isLoading={isLoading}
         leftIcon={!isLoading ? <UserIcon size={18} /> : undefined}
-        style={{ backgroundColor: "var(--color-primary-dark)", color: "white" }}
+        style={{
+          backgroundColor: "var(--color-primary-dark)",
+          color: "var(--color-text-inverse)",
+        }}
       >
         {isLoading ? "Creando cuenta..." : "Registrarme"}
       </Button>

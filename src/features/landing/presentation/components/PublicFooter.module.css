@@ -1,6 +1,6 @@
 .footer {
-  background-color: #0f172a;
-  color: rgba(255, 255, 255, 0.75);
+  background-color: var(--color-primary-dark);
+  color: color-mix(in srgb, var(--color-text-inverse) 75%, transparent);
   padding: var(--space-12) var(--space-6) var(--space-6);
 }
 
@@ -11,7 +11,8 @@
   grid-template-columns: 1fr;
   gap: var(--space-8);
   padding-bottom: var(--space-8);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid
+    color-mix(in srgb, var(--color-text-inverse) 10%, transparent);
 }
 
 @media (min-width: 768px) {
@@ -41,7 +42,7 @@
 
 .brandText {
   font-size: var(--fs-sm);
-  color: rgba(255, 255, 255, 0.6);
+  color: color-mix(in srgb, var(--color-text-inverse) 60%, transparent);
   line-height: 1.6;
   margin: 0;
   max-width: 400px;
@@ -64,7 +65,7 @@
 
 .list a {
   font-size: var(--fs-sm);
-  color: rgba(255, 255, 255, 0.6);
+  color: color-mix(in srgb, var(--color-text-inverse) 60%, transparent);
   transition: color var(--transition-fast);
   cursor: pointer;
 }
@@ -79,7 +80,7 @@
   padding-top: var(--space-4);
   text-align: center;
   font-size: var(--fs-xs);
-  color: rgba(255, 255, 255, 0.4);
+  color: color-mix(in srgb, var(--color-text-inverse) 40%, transparent);
 }
 
 .bottom p {

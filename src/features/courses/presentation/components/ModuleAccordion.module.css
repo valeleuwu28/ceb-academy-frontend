@@ -24,6 +24,12 @@
   background-color: var(--color-bg);
 }
 
+.header:focus-visible,
+.lessonRow:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: -2px;
+}
+
 .header:disabled {
   cursor: not-allowed;
 }
@@ -73,6 +79,17 @@
   transition: background-color var(--transition-fast);
 }
 
+@media (max-width: 560px) {
+  .header {
+    padding: var(--space-4);
+  }
+
+  .lessonRow {
+    padding-left: var(--space-5);
+    padding-right: var(--space-4);
+  }
+}
+
 .lessonLink:hover {
   background-color: var(--color-bg);
 }
@@ -120,11 +137,11 @@
 }
 
 .quizRow {
-  background-color: #fffbeb;
+  background-color: var(--color-warning-light);
 }
 
 .quizRow:hover {
-  background-color: #fef3c7;
+  background-color: var(--color-secondary-light);
 }
 
 .quizScore {

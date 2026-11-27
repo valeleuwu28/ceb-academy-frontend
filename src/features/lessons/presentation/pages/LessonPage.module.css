@@ -5,6 +5,16 @@
   max-width: 800px;
   margin: 0 auto;
 }
+
+@media (max-width: 560px) {
+  .pageLayout {
+    gap: var(--space-5);
+  }
+
+  .completeSection {
+    padding-block: var(--space-4);
+  }
+}
 .breadcrumb {
   font-size: var(--fs-sm);
 }
@@ -24,6 +34,7 @@
   gap: var(--space-8);
   width: 100%;
   overflow: visible;
+  min-width: 0;
 }
 .pageLayout {
   display: grid;
@@ -33,6 +44,7 @@
   width: 100%;
   max-width: 1400px;
   margin: 0 auto;
+  min-width: 0;
 }
 .mainContent {
   min-width: 0;

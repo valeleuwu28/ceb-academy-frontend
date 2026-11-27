@@ -43,7 +43,7 @@
 /* ============ CONTROLES ============ */
 .controlsRow {
   display: grid;
-  grid-template-columns: 1fr 300px;
+  grid-template-columns: minmax(0, 1fr) minmax(220px, 300px);
   gap: var(--space-4);
 }
 
@@ -75,6 +75,7 @@
 
 .searchInput:focus {
   border-color: var(--color-primary);
+  box-shadow: var(--shadow-focus);
 }
 
 .sectionSelect {
@@ -90,6 +91,12 @@
   cursor: pointer;
 }
 
+.sectionSelect:focus-visible {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: var(--shadow-focus);
+}
+
 /* ============ TABS ============ */
 .tabs {
   display: flex;
@@ -97,6 +104,7 @@
   border-bottom: 1px solid var(--color-border);
   padding-bottom: var(--space-2);
   overflow-x: auto; /* Para móviles */
+  scrollbar-width: thin;
 }
 
 .tab {
@@ -116,7 +124,7 @@
 }
 
 .activeTab {
-  color: rgb(76, 123, 108);
+  color: var(--color-primary);
   border-bottom-color: var(--color-primary-dark);
 }
 
@@ -151,7 +159,16 @@
 }
 
 @media (max-width: 640px) {
+  .page {
+    padding-top: var(--space-5);
+    gap: var(--space-5);
+  }
+
   .grid {
     grid-template-columns: 1fr;
+  }
+
+  .tabs {
+    gap: var(--space-4);
   }
 }

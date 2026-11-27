@@ -13,10 +13,10 @@ h3,
 h4,
 h5,
 h6 {
-  font-family: var(--font-heading); /* ← ahora serif */
-  font-weight: var(--fw-heading); /* 500, más elegante en serif */
+  font-family: var(--font-heading);
+  font-weight: var(--fw-heading);
   line-height: 1.15;
-  letter-spacing: -0.01em; /* ajuste fino para Cormorant */
+  letter-spacing: -0.01em;
   color: var(--color-text);
 }
 
@@ -47,4 +47,9 @@ p {
 small {
   font-size: var(--fs-sm);
   color: var(--color-text-muted);
+}
+
+::selection {
+  color: var(--color-text);
+  background-color: var(--color-accent);
 }

@@ -4,6 +4,7 @@
   background-color: var(--color-surface);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
   overflow: hidden;
   height: 100%;
   transition:
@@ -12,8 +13,13 @@
 }
 
 .card:hover {
-  transform: translateY(-2px);
-  box-shadow: var(--shadow-md);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-card-hover);
+  border-color: var(--color-primary-light);
+}
+
+.card:focus-within {
+  border-color: var(--color-primary);
 }
 
 .imageLink {
@@ -24,7 +30,7 @@
 /* Hacemos la imagen más alta (antes 160px) */
 .coverWrapper {
   width: 100%;
-  height: 220px;
+  height: clamp(180px, 18vw, 220px);
   overflow: hidden;
 }
 
@@ -46,10 +52,9 @@
 }
 
 .content {
-  height: 50%;
   display: flex;
   flex-direction: column;
-  padding: var(--space-4) var(--space-4); /* Padding un poco más ajustado a lo ancho */
+  padding: var(--space-5);
   flex: 1;
 }
 
@@ -94,19 +99,19 @@
 .ctaButton {
   width: 100%;
   padding: var(--space-2) var(--space-4);
-  background-color: transparent;
-  border: 1px solid var(--color-border);
+  background-color: var(--color-primary);
+  border: 1px solid var(--color-primary);
   border-radius: var(--radius-md);
   font-family: var(--font-sans);
   font-size: var(--fs-sm);
   font-weight: var(--fw-semibold);
-  color: var(--color-text);
+  color: var(--color-text-inverse);
   text-align: center;
   transition: all var(--transition-fast);
   cursor: pointer;
 }
 
 .ctaButton:hover {
-  background-color: var(--color-bg);
-  border-color: var(--color-primary);
+  background-color: var(--color-primary-hover);
+  border-color: var(--color-primary-hover);
 }

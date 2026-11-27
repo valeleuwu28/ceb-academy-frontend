@@ -92,7 +92,10 @@ export function LoginForm({ onSubmit }: LoginFormProps) {
         fullWidth
         isLoading={isLoading}
         leftIcon={!isLoading ? <Lock size={18} /> : undefined}
-        style={{ backgroundColor: "var(--color-primary-dark)", color: "white" }} // Fuerza el botón verde oscuro de la imagen
+        style={{
+          backgroundColor: "var(--color-primary-dark)",
+          color: "var(--color-text-inverse)",
+        }}
       >
         {isLoading ? "Ingresando..." : "Ingresar"}
       </Button>

@@ -8,6 +8,15 @@
   box-shadow: var(--shadow-md);
   min-height: 320px;
   max-height: 520px;
+  border: 1px solid color-mix(in srgb, var(--color-text-inverse) 18%, transparent);
+  transition:
+    box-shadow var(--transition-base),
+    transform var(--transition-base);
+}
+
+.card:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-2px);
 }
 
 .content {
@@ -25,7 +34,7 @@
   font-weight: var(--fw-semibold);
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.7);
+  color: color-mix(in srgb, var(--color-text-inverse) 70%, transparent);
 }
 
 .title {
@@ -39,7 +48,7 @@
 
 .description {
   font-size: var(--fs-base);
-  color: rgba(255, 255, 255, 0.85);
+  color: color-mix(in srgb, var(--color-text-inverse) 85%, transparent);
   margin: 0;
   line-height: 1.5;
 }
@@ -57,21 +66,21 @@
   flex: 1;
   max-width: 320px;
   height: 6px;
-  background-color: rgba(255, 255, 255, 0.2);
+  background-color: color-mix(in srgb, var(--color-text-inverse) 20%, transparent);
   border-radius: var(--radius-full);
   overflow: hidden;
 }
 
 .progressBarFill {
   height: 100%;
-  background-color: var(--color-primary-light); /* Color teal claro */
+  background-color: var(--color-secondary);
   border-radius: var(--radius-full);
   transition: width var(--transition-base);
 }
 
 .progressText {
   font-size: var(--fs-sm);
-  color: rgba(255, 255, 255, 0.9);
+  color: color-mix(in srgb, var(--color-text-inverse) 90%, transparent);
   white-space: nowrap;
 }
 
@@ -124,5 +133,20 @@
 
   .progressBarWrapper {
     max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .content {
+    padding: var(--space-5);
+  }
+
+  .title {
+    font-size: var(--fs-2xl);
+  }
+
+  .progressSection {
+    align-items: flex-start;
+    flex-direction: column;
   }
 }

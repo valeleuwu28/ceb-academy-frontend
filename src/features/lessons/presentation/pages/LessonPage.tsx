@@ -128,7 +128,7 @@ export function LessonPage() {
   if (error) {
     return (
       <div className={styles.loadingWrapper}>
-        <p style={{ color: "red" }}>Error: {error}</p>
+        <p style={{ color: "var(--color-danger)" }}>Error: {error}</p>
         <Link to={buildRoute.courseDetail(courseId ?? "")}>
           ← Volver al curso
         </Link>
@@ -176,7 +176,7 @@ export function LessonPage() {
 
         <div className={styles.content}>
           {data.contents.length === 0 ? (
-            <p style={{ color: "#666" }}>
+            <p style={{ color: "var(--color-text-muted)" }}>
               Esta lección aún no tiene contenido publicado.
             </p>
           ) : (

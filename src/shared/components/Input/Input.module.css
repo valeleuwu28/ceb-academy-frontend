@@ -16,6 +16,7 @@
 
 .input {
   width: 100%;
+  min-height: 46px;
   padding: var(--space-3) var(--space-4);
   font-size: var(--fs-base);
   color: var(--color-text);
@@ -24,13 +25,28 @@
   border-radius: var(--radius-md);
   transition:
     border-color var(--transition-fast),
-    box-shadow var(--transition-fast);
+    box-shadow var(--transition-fast),
+    background-color var(--transition-fast);
 }
 
-.input:focus {
+.input:hover:not(:disabled) {
+  border-color: var(--color-primary-light);
+}
+
+.input:focus-visible {
   outline: none;
   border-color: var(--color-primary);
-  box-shadow: 0 0 0 3px var(--color-primary-light);
+  box-shadow: var(--shadow-focus);
+}
+
+.input::placeholder {
+  color: var(--color-text-muted);
+  opacity: 0.72;
+}
+
+.input:disabled {
+  background-color: var(--color-bg);
+  cursor: not-allowed;
 }
 
 .inputError {

@@ -2,6 +2,7 @@
   display: flex;
   flex-direction: column;
   gap: var(--space-6);
+  width: 100%;
   max-width: 1000px;
 }
 
@@ -72,6 +73,7 @@
 .moduleActions {
   display: flex;
   gap: var(--space-1);
+  flex-wrap: wrap;
 }
 
 .moduleMetrics {
@@ -83,6 +85,7 @@
   padding: var(--space-2) 0;
   border-top: 1px dashed var(--color-border);
   border-bottom: 1px dashed var(--color-border);
+  flex-wrap: wrap;
 }
 
 .moduleMetrics > span {
@@ -149,4 +152,18 @@
   display: grid;
   place-items: center;
   min-height: 300px;
+}
+
+@media (max-width: 560px) {
+  .moduleMetrics {
+    gap: var(--space-2) var(--space-4);
+  }
+
+  .lessonItem {
+    align-items: flex-start;
+  }
+
+  .quizActions {
+    flex-wrap: wrap;
+  }
 }

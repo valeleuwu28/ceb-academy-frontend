@@ -147,6 +147,9 @@
 
 @media (max-width: 1024px) {
   .sidebar {
-    display: none; /* Se oculta en móviles para no romper el layout */
+    position: static;
+    top: auto;
+    width: 100%;
+    max-height: min(42vh, 360px);
   }
 }

@@ -32,6 +32,7 @@ export function Sidebar() {
               cn(styles.link, isActive && styles.active)
             }
           >
+            <Icon size={18} />
             <span>{label}</span>
           </NavLink>
         ))}

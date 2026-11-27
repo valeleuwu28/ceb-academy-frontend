@@ -4,6 +4,7 @@
   display: flex;
   flex-direction: column;
   gap: var(--space-6);
+  width: 100%;
   max-width: 800px;
 }
 
@@ -71,10 +72,10 @@
   resize: vertical;
 }
 
-.textarea:focus {
+.textarea:focus-visible {
   outline: none;
   border-color: var(--color-primary);
-  box-shadow: 0 0 0 3px var(--color-primary-light);
+  box-shadow: var(--shadow-focus);
 }
 
 .formActions {
@@ -139,4 +140,20 @@
   display: flex;
   justify-content: flex-end;
   gap: var(--space-2);
+}
+
+@media (max-width: 560px) {
+  .page {
+    gap: var(--space-5);
+  }
+
+  .lessonsHeader {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: var(--space-3);
+  }
+
+  .modalActions {
+    flex-wrap: wrap;
+  }
 }

@@ -3,16 +3,27 @@
   align-items: center;
   gap: var(--space-3);
   padding: var(--space-4);
+  min-height: 60px;
   background-color: var(--color-surface);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
   cursor: pointer;
-  transition: all var(--transition-fast);
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast),
+    box-shadow var(--transition-fast),
+    transform var(--transition-fast);
 }
 
 .option:hover {
   border-color: var(--color-primary);
-  background-color: var(--color-bg);
+  box-shadow: var(--shadow-sm);
+  transform: translateY(-1px);
+}
+
+.option:focus-within {
+  outline: 2px solid var(--color-accent-hover);
+  outline-offset: 2px;
 }
 
 .optionSelected {

@@ -5,26 +5,48 @@
   gap: var(--space-2);
   font-weight: var(--fw-medium);
   border-radius: var(--radius-md);
-  transition: all var(--transition-fast);
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast),
+    box-shadow var(--transition-fast),
+    color var(--transition-fast),
+    transform var(--transition-fast);
   white-space: nowrap;
   user-select: none;
+}
+
+.button:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.button:active:not(:disabled) {
+  transform: translateY(0) scale(0.98);
+}
+
+.button:focus-visible {
+  outline: none;
+  box-shadow: var(--shadow-focus);
 }
 
 .button:disabled {
   opacity: 0.6;
   cursor: not-allowed;
+  transform: none;
 }
 
 /* Sizes */
 .sm {
+  min-height: 36px;
   padding: var(--space-2) var(--space-3);
   font-size: var(--fs-sm);
 }
 .md {
+  min-height: 44px;
   padding: var(--space-3) var(--space-4);
   font-size: var(--fs-base);
 }
 .lg {
+  min-height: 50px;
   padding: var(--space-4) var(--space-6);
   font-size: var(--fs-lg);
 }
@@ -40,7 +62,10 @@
 
 .secondary {
   background-color: var(--color-secondary);
-  color: var(--color-text-inverse);
+  color: var(--color-primary-dark);
+}
+.secondary:hover:not(:disabled) {
+  background-color: var(--color-secondary-hover);
 }
 
 .outline {
@@ -63,6 +88,9 @@
 .danger {
   background-color: var(--color-danger);
   color: var(--color-text-inverse);
+}
+.danger:hover:not(:disabled) {
+  background-color: var(--color-vino-hover);
 }
 
 /* Utilities */

@@ -88,7 +88,7 @@ export function QuizPage() {
           }}
         >
           <h2>🔒 Evaluación bloqueada</h2>
-          <p style={{ color: "#666" }}>
+          <p style={{ color: "var(--color-text-muted)" }}>
             Debes completar todas las lecciones del módulo antes de rendir la
             evaluación.
           </p>
@@ -107,7 +107,9 @@ export function QuizPage() {
     return (
       <div className={styles.page}>
         <div style={{ padding: 40, textAlign: "center" }}>
-          <p style={{ color: "red" }}>{error ?? "Quiz no disponible"}</p>
+          <p style={{ color: "var(--color-danger)" }}>
+            {error ?? "Quiz no disponible"}
+          </p>
           <Button
             variant="outline"
             onClick={() => navigate(buildRoute.courseDetail(courseId ?? ""))}

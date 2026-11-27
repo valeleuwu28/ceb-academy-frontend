@@ -1,52 +1,58 @@
 :root {
   /* ============================================
-     PALETA INSTITUCIONAL CEB - ÁREA EVANGELIZACIÓN
+     PALETA INSTITUCIONAL CEB
+     Inspiración: Marrón, amarillo y celeste
      ============================================ */
 
-  /* Color primario: verde agua */
-  --color-primary: #32a69a;
-  --color-primary-hover: #2a8d83;
-  --color-primary-light: #bae4d2;
-  --color-primary-dark: #1f6b63;
+  /* Color primario: marrón */
+  --color-primary: #7a5542;
+  --color-primary-hover: #634332;
+  --color-primary-light: #e8dcd5;
+  --color-primary-dark: #4b3429;
 
-  /* Color secundario: naranja */
-  --color-secondary: #f26716;
-  --color-secondary-hover: #d95711;
-  --color-secondary-light: #fde4d4;
+  /* Color secundario: amarillo cálido */
+  --color-secondary: #f7c97f;
+  --color-secondary-hover: #eab86a;
+  --color-secondary-light: #fff1d9;
 
-  /* Acento: mostaza */
-  --color-accent: #ffa300;
-  --color-accent-hover: #e09000;
-  --color-accent-light: #fff1cc;
+  /* Color de acento: celeste */
+  --color-accent: #b9d9eb;
+  --color-accent-hover: #9fc5da;
+  --color-accent-light: #e7f2f8;
 
-  /* Énfasis / errores: rojo vino */
-  --color-vino: #97162e;
-  --color-vino-hover: #7c1126;
-  --color-vino-light: #f9d9de;
+  /* Énfasis / errores */
+  --color-vino: #974b42;
+  --color-vino-hover: #7c3932;
+  --color-vino-light: #f5e1dd;
 
   /* Estados semánticos */
-  --color-success: #32a69a;
-  --color-success-light: #bae4d2;
-  --color-warning: #ffa300;
-  --color-warning-light: #fff1cc;
-  --color-danger: #97162e;
-  --color-danger-light: #f9d9de;
-  --color-info: #32a69a;
-  --color-info-light: #bae4d2;
+  --color-success: #63866c;
+  --color-success-light: #e2ede3;
+
+  --color-warning: #d99c35;
+  --color-warning-light: #fff1d9;
+
+  --color-danger: #974b42;
+  --color-danger-light: #f5e1dd;
+
+  --color-info: #5c91ae;
+  --color-info-light: #e7f2f8;
 
   /* Neutros */
-  --color-bg: #f7faf9;
+  --color-bg: #faf8f5;
   --color-surface: #ffffff;
-  --color-border: #d9e8e4;
-  --color-text: #1a2e2b;
-  --color-text-muted: #5c7370;
+  --color-border: #e6ddd6;
+  --color-text: #382d27;
+  --color-text-muted: #82746c;
   --color-text-inverse: #ffffff;
 
   /* Tipografía */
   --font-sans:
     "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
   --font-serif: "Cormorant Garamond", "Georgia", "Times New Roman", serif;
-  --font-heading: var(--font-serif); /* ← títulos usan serif */
+
+  --font-heading: var(--font-serif);
 
   --fs-xs: 0.75rem;
   --fs-sm: 0.875rem;
@@ -62,9 +68,8 @@
   --fw-semibold: 600;
   --fw-bold: 700;
 
-  /* Pesos específicos para titulares serif */
-  --fw-heading: 500;
-  --fw-heading-strong: 600;
+  --fw-heading: 600;
+  --fw-heading-strong: 700;
 
   /* Espaciado */
   --space-1: 0.25rem;
@@ -79,17 +84,20 @@
   --space-16: 4rem;
 
   /* Radios */
-  --radius-sm: 4px;
-  --radius-md: 8px;
-  --radius-lg: 12px;
-  --radius-xl: 16px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --radius-2xl: 28px;
   --radius-full: 9999px;
 
   /* Sombras */
-  --shadow-sm: 0 1px 2px rgba(26, 46, 43, 0.06);
-  --shadow-md: 0 4px 6px rgba(26, 46, 43, 0.08);
-  --shadow-lg: 0 10px 15px rgba(26, 46, 43, 0.1);
-  --shadow-xl: 0 20px 25px rgba(26, 46, 43, 0.15);
+  --shadow-sm: 0 1px 3px rgba(56, 45, 39, 0.06);
+  --shadow-md: 0 8px 20px rgba(56, 45, 39, 0.08);
+  --shadow-lg: 0 16px 36px rgba(56, 45, 39, 0.1);
+  --shadow-xl: 0 24px 56px rgba(56, 45, 39, 0.14);
+  --shadow-focus: 0 0 0 4px var(--color-primary-light);
+  --shadow-card-hover: 0 14px 32px rgba(56, 45, 39, 0.12);
 
   /* Layout */
   --navbar-height: 64px;
