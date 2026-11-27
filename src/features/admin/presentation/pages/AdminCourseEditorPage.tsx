@@ -7,7 +7,7 @@ import { Card } from "@shared/components/Card";
 import { Badge } from "@shared/components/Badge";
 import { FileUploader } from "@shared/components/FileUploader/FileUploader";
 import { apiAdminRepository } from "../../infrastructure/ApiAdminRepository";
-import { buildRoute } from "@shared/constants/routes";
+import { ROUTES, buildRoute } from "@shared/constants/routes";
 import { resolveAssetUrl } from "@shared/utils/assetUrl";
 import type { Section } from "@core/ports/AdminRepository";
 import styles from "./AdminCourseEditorPage.module.css";
