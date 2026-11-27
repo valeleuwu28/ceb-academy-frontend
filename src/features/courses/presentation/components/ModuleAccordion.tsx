@@ -28,18 +28,6 @@ interface ModuleAccordionProps {
   completedLessonIds: Set<string>;
   defaultOpen?: boolean;
 }
-function getLessonStatus(
-  lessonId: string,
-  moduleStatus: ModuleStatus,
-  completedLessonIds: Set<string>,
-  isFirstIncomplete: boolean,
-): LessonStatus {
-  if (completedLessonIds.has(lessonId)) return "completed";
-  if (moduleStatus === "locked") return "locked";
-  if (isFirstIncomplete) return "current";
-  return "locked";
-}
-
 function getQuizStatus(
   moduleStatus: ModuleStatus,
   progress: ModuleProgress | null,

@@ -3,14 +3,11 @@ import { Link } from "react-router-dom";
 import {
   ChevronDown,
   ChevronUp,
-  Pencil,
   Trash2,
   BookOpen,
-  Clock,
-  CheckCircle2,
 } from "lucide-react";
 import { Button } from "@shared/components/Button";
-import { ROUTES, buildRoute } from "@shared/constants/routes";
+import { buildRoute } from "@shared/constants/routes";
 import { resolveAssetUrl } from "@shared/utils/assetUrl";
 import { apiAdminRepository } from "../../infrastructure/ApiAdminRepository";
 import type { AdminCourseSummary } from "@core/ports/AdminRepository";

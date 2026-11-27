@@ -1,6 +1,5 @@
 import { useRef, useState, type DragEvent } from "react";
 import { Upload, Link as LinkIcon, X, Loader2 } from "lucide-react";
-import { Button } from "@shared/components/Button";
 import { Input } from "@shared/components/Input";
 import { apiAdminRepository } from "@features/admin/infrastructure/ApiAdminRepository";
 import styles from "./FileUploader.module.css";

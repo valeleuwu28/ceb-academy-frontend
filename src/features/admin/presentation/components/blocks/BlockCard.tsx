@@ -4,9 +4,7 @@ import {
   ChevronDown,
   Trash2,
   GripVertical,
-  Save,
 } from "lucide-react";
-import { Button } from "@shared/components/Button";
 import type { ContentBlockDetail } from "@core/ports/AdminRepository";
 import styles from "./BlockCard.module.css";
 

@@ -2,9 +2,6 @@ import { NavLink } from "react-router-dom";
 import {
   LayoutDashboard,
   BookOpen,
-  Users,
-  Award,
-  Settings,
 } from "lucide-react";
 import { ROUTES } from "@shared/constants/routes";
 import styles from "./AdminSidebar.module.css";

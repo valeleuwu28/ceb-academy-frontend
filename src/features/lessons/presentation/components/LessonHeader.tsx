@@ -1,4 +1,4 @@
-import { Clock, BookOpen } from "lucide-react";
+import { Clock } from "lucide-react";
 import { Badge } from "@shared/components/Badge";
 import type { Lesson } from "@core/domain/entities/Lesson";
 import styles from "./LessonHeader.module.css";

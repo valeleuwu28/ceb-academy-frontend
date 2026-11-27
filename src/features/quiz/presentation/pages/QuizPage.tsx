@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react";
-import { useParams, Navigate, useNavigate } from "react-router-dom";
+import { useParams, useNavigate } from "react-router-dom";
 import { Spinner } from "@shared/components/Spinner";
 import { Button } from "@shared/components/Button";
-import { ROUTES, buildRoute } from "@shared/constants/routes";
+import { buildRoute } from "@shared/constants/routes";
 import { QuizHeader } from "../components/QuizHeader";
 import { QuizProgress } from "../components/QuizProgress";
 import { QuizQuestion } from "../components/QuizQuestion";

@@ -1,8 +1,7 @@
 import { useEffect, useState } from "react";
-import { useParams, Navigate, useLocation, Link } from "react-router-dom";
-import { Check, Clock, BookOpen, Award, Heart } from "lucide-react";
+import { useParams, Navigate, useLocation } from "react-router-dom";
+import { Check, Heart } from "lucide-react";
 import { Spinner } from "@shared/components/Spinner";
-import { Button } from "@shared/components/Button";
 import { CourseHeader } from "../components/CourseHeader";
 import { CourseSidebar } from "../components/CourseSidebar";
 import { CourseEnrollButton } from "../components/CourseEnrollButton";

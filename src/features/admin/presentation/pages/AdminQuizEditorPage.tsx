@@ -3,7 +3,6 @@ import { Link, useParams } from "react-router-dom";
 import { ArrowLeft, Plus } from "lucide-react";
 import { Spinner } from "@shared/components/Spinner";
 import { Button } from "@shared/components/Button";
-import { Input } from "@shared/components/Input";
 import { Modal } from "@shared/components/Modal";
 import { apiAdminRepository } from "../../infrastructure/ApiAdminRepository";
 import { buildRoute } from "@shared/constants/routes";

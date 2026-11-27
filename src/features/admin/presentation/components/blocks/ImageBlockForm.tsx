@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { Save, Image as ImageIcon } from "lucide-react";
+import { Save } from "lucide-react";
 import { Button } from "@shared/components/Button";
 import { Input } from "@shared/components/Input";
 import { apiAdminRepository } from "../../../infrastructure/ApiAdminRepository";

@@ -2,7 +2,6 @@ import { useState, type FormEvent } from "react";
 import { Mail, Lock, AlertCircle } from "lucide-react";
 import { Button } from "@shared/components/Button";
 import { Input } from "@shared/components/Input";
-import { Logo } from "@shared/components/Logo";
 import { AuthError } from "@core/domain/errors/AuthError";
 import type { LoginCredentials } from "@features/auth/domain/LoginCredentials";
 import styles from "./LoginForm.module.css";

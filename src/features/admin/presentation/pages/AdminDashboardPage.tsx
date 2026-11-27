@@ -5,14 +5,12 @@ import {
   Award,
   CheckCircle,
   TrendingUp,
-  Clock,
 } from "lucide-react";
 import { Card } from "@shared/components/Card";
 import { Spinner } from "@shared/components/Spinner";
 import { apiAdminRepository } from "../../infrastructure/ApiAdminRepository";
 import type { AdminStats } from "@core/ports/AdminRepository";
 import { Link } from "react-router-dom";
-import { ROUTES } from "@shared/constants/routes";
 import styles from "./AdminDashboardPage.module.css";
 
 export function AdminDashboardPage() {

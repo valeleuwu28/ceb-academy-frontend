@@ -1,5 +1,3 @@
-import type { Module } from "./Module";
-
 export type CourseStatus = "DRAFT" | "PUBLISHED" | "ARCHIVED";
 
 export interface Course {

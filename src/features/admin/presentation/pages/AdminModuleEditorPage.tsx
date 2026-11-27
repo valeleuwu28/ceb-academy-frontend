@@ -1,13 +1,13 @@
 import { useEffect, useState, type FormEvent } from "react";
 import { useParams, Link, useNavigate } from "react-router-dom";
-import { Save, ArrowLeft, Plus, Trash2 } from "lucide-react";
+import { Save, ArrowLeft, Plus } from "lucide-react";
 import { Button } from "@shared/components/Button";
 import { Input } from "@shared/components/Input";
 import { Spinner } from "@shared/components/Spinner";
 import { Card } from "@shared/components/Card";
 import { Modal } from "@shared/components/Modal";
 import { apiAdminRepository } from "../../infrastructure/ApiAdminRepository";
-import { ROUTES, buildRoute } from "@shared/constants/routes";
+import { buildRoute } from "@shared/constants/routes";
 import type { AdminModuleDetail } from "@core/ports/AdminRepository";
 import styles from "./AdminModuleEditorPage.module.css";
 

@@ -31,7 +31,6 @@ export function ModuleAccordion({
   courseId,
   index,
   status,
-  progress,
   completedLessonIds,
   defaultOpen = false,
 }: ModuleAccordionProps) {

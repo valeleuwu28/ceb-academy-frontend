@@ -1,5 +1,5 @@
 import { Link, useNavigate } from "react-router-dom";
-import { LogIn, LayoutDashboard, UserPlus } from "lucide-react";
+import { LayoutDashboard, UserPlus } from "lucide-react";
 import { Button } from "@shared/components/Button";
 import { Logo } from "@shared/components/Logo";
 import { useAuth } from "@shared/hooks/useAuth";

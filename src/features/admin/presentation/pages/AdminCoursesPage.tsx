@@ -1,6 +1,6 @@
 import { useEffect, useState, useMemo } from "react";
 import { Link } from "react-router-dom";
-import { Plus, Search } from "lucide-react";
+import { Search } from "lucide-react";
 import { Button } from "@shared/components/Button";
 import { Spinner } from "@shared/components/Spinner";
 import { EmptyState } from "@shared/components/EmptyState";

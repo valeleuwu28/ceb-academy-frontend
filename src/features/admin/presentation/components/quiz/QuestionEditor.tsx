@@ -9,7 +9,6 @@ import {
   X,
 } from "lucide-react";
 import { Button } from "@shared/components/Button";
-import { Input } from "@shared/components/Input";
 import { apiAdminRepository } from "../../../infrastructure/ApiAdminRepository";
 import type {
   AdminQuizQuestion,

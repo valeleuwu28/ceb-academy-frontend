@@ -35,7 +35,7 @@ export function CertificatesPage() {
 
     Promise.all([
       getCertificates(user.id),
-      mockCourseRepository.getMyCourses(user.id),
+      mockCourseRepository.getMyCourses(),
     ])
       .then(([certs, courses]) => {
         if (cancelled) return;
